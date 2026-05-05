@@ -4,8 +4,9 @@ Each filter function returns True if the path PASSES the check (i.e. is feasible
 """
 
 
+#检查路径中中转站数量是否不超过最大允许值
 def check_max_transship(path: list[str], max_transship: int | None) -> bool:
-    """Check that intermediate nodes do not exceed max_transship.
+    """检查路径中中转站数量是否不超过最大允许值
 
     transship_count = len(path) - 2  (excluding origin and destination)
     """
@@ -16,14 +17,16 @@ def check_max_transship(path: list[str], max_transship: int | None) -> bool:
 
 
 def check_sla(total_time: float, sla_time: float | None) -> bool:
-    """Check that total time does not exceed SLA."""
+    """检查路径总时间是否不超过 SLA 时间
+    """
     if sla_time is None:
         return True
     return total_time <= sla_time
 
 
 def check_forbidden_nodes(path: list[str], forbidden_nodes: list[str] | None) -> bool:
-    """Check that path does not pass through any forbidden node."""
+    """检查路径是否不包含任何禁止节点
+    """
     if not forbidden_nodes:
         return True
     return not any(n in forbidden_nodes for n in path)
@@ -32,7 +35,8 @@ def check_forbidden_nodes(path: list[str], forbidden_nodes: list[str] | None) ->
 def check_forbidden_edges(
     path: list[str], forbidden_edges: list[tuple[str, str]] | None
 ) -> bool:
-    """Check that path does not use any forbidden edge."""
+    """检查路径是否不包含任何禁止边
+    """
     if not forbidden_edges:
         return True
     path_edges = {(path[i], path[i + 1]) for i in range(len(path) - 1)}
@@ -42,7 +46,8 @@ def check_forbidden_edges(
 def check_must_pass_nodes(
     path: list[str], must_pass_nodes: list[str] | None
 ) -> bool:
-    """Check that path passes through all must-pass nodes."""
+    """检查路径是否包含所有必须通过的节点
+    """
     if not must_pass_nodes:
         return True
     return all(n in path for n in must_pass_nodes)
@@ -53,8 +58,8 @@ def check_product_compatibility(
 ) -> bool:
     """Check that every node and edge on the path supports the product type.
 
-    If product_type is None or node/edge has no service_products attribute,
-    the check passes (no restriction).
+    If product_type is None or node/edge has no service_products attribute,     
+    检查路径中每个节点和边是否支持指定的产品类型
     """
     if not product_type:
         return True
