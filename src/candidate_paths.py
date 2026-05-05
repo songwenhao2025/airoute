@@ -3,16 +3,24 @@
 import networkx as nx
 import pandas as pd
 
-
+# 为每个 OD 生成 K 条候选路径，用于后续 MILP 选路
 def generate_k_candidate_paths(
+    # 输入参数
     graph: nx.DiGraph,
     origin: str,
     destination: str,
+    # k 条候选路径
     k: int = 3,
+
+    # 权重函数，默认 travel_time
     weight: str = "travel_time",
+    # 最大跳数
     max_hops: int | None = None,
+    # 最大总时间
     max_total_time: float | None = None,
+    # 禁止经过的节点
     forbidden_nodes: list[str] | None = None,
+    # 禁止经过的边
     forbidden_edges: list[tuple[str, str]] | None = None,
 ) -> list[dict]:
     """Generate up to K candidate paths from origin to destination.
@@ -22,8 +30,10 @@ def generate_k_candidate_paths(
     """
     # Build a subgraph excluding forbidden nodes and edges
     sub = graph.copy()
+    # 移除禁止经过的节点和边
     if forbidden_nodes:
         sub.remove_nodes_from(forbidden_nodes)
+        # 移除禁止经过的边
     if forbidden_edges:
         sub.remove_edges_from(forbidden_edges)
 
@@ -74,6 +84,7 @@ def batch_generate_candidate_paths(
     max_total_time: float | None = None,
     forbidden_nodes: list[str] | None = None,
     forbidden_edges: list[tuple[str, str]] | None = None,
+    # 输入参数
 ) -> pd.DataFrame:
     """Generate candidate paths for all OD pairs.
 
