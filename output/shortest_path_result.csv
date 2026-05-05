@@ -1,0 +1,4 @@
+od_id,origin,destination,path,reachable,hop_count,total_travel_time,total_cost,shortest_mode
+OD1,A,D,A -> C -> D,True,2,12.0,130.0,cost
+OD2,A,E,A -> C -> D -> E,True,3,17.0,180.0,cost
+OD3,B,E,B -> D -> E,True,2,12.0,140.0,cost

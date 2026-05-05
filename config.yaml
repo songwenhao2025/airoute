@@ -1,0 +1,16 @@
+input:
+  nodes_file: data/nodes.csv
+  edges_file: data/edges.csv
+  od_file: data/od.csv
+
+output:
+  output_dir: output/
+
+routing:
+  candidate_k: 3
+  shortest_path_weight: travel_time
+  max_hops: 5
+
+optimization:
+  objective: cost
+  solver: ortools

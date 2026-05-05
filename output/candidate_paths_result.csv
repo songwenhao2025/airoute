@@ -1,0 +1,10 @@
+od_id,origin,destination,path_id,path,hop_count,total_travel_time,total_cost
+OD1,A,D,P1,A -> B -> D,2,12.0,190.0
+OD1,A,D,P2,A -> C -> D,2,12.0,130.0
+OD1,A,D,P3,A -> B -> C -> D,3,12.0,200.0
+OD2,A,E,P1,A -> B -> D -> E,3,17.0,240.0
+OD2,A,E,P2,A -> C -> D -> E,3,17.0,180.0
+OD2,A,E,P3,A -> B -> C -> D -> E,4,17.0,250.0
+OD3,B,E,P1,B -> D -> E,2,12.0,140.0
+OD3,B,E,P2,B -> C -> D -> E,3,12.0,150.0
+OD3,B,E,P3,B -> C -> E,2,13.0,160.0

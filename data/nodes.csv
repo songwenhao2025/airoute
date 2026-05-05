@@ -1,0 +1,6 @@
+node_id,node_name,node_type,enabled
+A,上海分拨,hub,1
+B,杭州分拨,sort_center,1
+C,南京分拨,sort_center,1
+D,合肥分拨,sort_center,1
+E,武汉分拨,hub,1

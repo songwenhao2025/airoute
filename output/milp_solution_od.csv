@@ -1,0 +1,4 @@
+od_id,origin,destination,demand,allocated_demand,status
+OD1,A,D,10,10.0,fulfilled
+OD2,A,E,15,15.0,fulfilled
+OD3,B,E,8,8.0,fulfilled

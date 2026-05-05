@@ -1,0 +1,4 @@
+od_id,origin,destination,demand,sla_time,product_type
+OD1,A,D,10,20,normal
+OD2,A,E,15,24,normal
+OD3,B,E,8,18,normal
