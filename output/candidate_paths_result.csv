@@ -1,10 +1,12 @@
-od_id,origin,destination,path_id,path,hop_count,total_travel_time,total_cost
-OD1,A,D,P1,A -> B -> D,2,12.0,190.0
-OD1,A,D,P2,A -> C -> D,2,12.0,130.0
-OD1,A,D,P3,A -> B -> C -> D,3,12.0,200.0
-OD2,A,E,P1,A -> B -> D -> E,3,17.0,240.0
-OD2,A,E,P2,A -> C -> D -> E,3,17.0,180.0
-OD2,A,E,P3,A -> B -> C -> D -> E,4,17.0,250.0
-OD3,B,E,P1,B -> D -> E,2,12.0,140.0
-OD3,B,E,P2,B -> C -> D -> E,3,12.0,150.0
-OD3,B,E,P3,B -> C -> E,2,13.0,160.0
+od_id,origin,destination,path_id,path,hop_count,transship_count,total_line_travel_time,total_line_cost,total_handling_time,total_handling_cost,total_time,total_cost_all_in,feasible_sla,feasible_product
+OD1,A,D,P1,A -> B -> D,2,1,12.0,190.0,1.5,15.0,13.5,205.0,True,True
+OD1,A,D,P2,A -> C -> D,2,1,12.0,130.0,1.5,12.0,13.5,142.0,True,True
+OD1,A,D,P3,A -> B -> C -> D,3,2,12.0,200.0,3.0,27.0,15.0,227.0,True,True
+OD2,A,E,P1,A -> B -> D -> E,3,2,17.0,240.0,2.5,25.0,19.5,265.0,True,True
+OD2,A,E,P2,A -> C -> D -> E,3,2,17.0,180.0,2.5,22.0,19.5,202.0,True,True
+OD2,A,E,P3,A -> B -> C -> D -> E,4,3,17.0,250.0,4.0,37.0,21.0,287.0,True,True
+OD2,A,E,P4,A -> C -> E,2,1,18.0,190.0,1.5,12.0,19.5,202.0,True,True
+OD2,A,E,P5,A -> B -> C -> E,3,2,18.0,260.0,3.0,27.0,21.0,287.0,True,True
+OD3,B,E,P1,B -> D -> E,2,1,12.0,140.0,1.0,10.0,13.0,150.0,True,True
+OD3,B,E,P2,B -> C -> D -> E,3,2,12.0,150.0,2.5,22.0,14.5,172.0,True,True
+OD3,B,E,P3,B -> C -> E,2,1,13.0,160.0,1.5,12.0,14.5,172.0,True,True

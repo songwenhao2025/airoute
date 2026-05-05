@@ -1,4 +1,5 @@
-od_id,origin,destination,demand,sla_time,product_type
-OD1,A,D,10,20,normal
-OD2,A,E,15,24,normal
-OD3,B,E,8,18,normal
+od_id,origin,destination,demand,sla_time,max_transship,product_type,priority,must_pass_nodes,forbidden_nodes,forbidden_arcs
+OD1,A,D,10,20,2,normal,1,,,
+OD2,A,E,15,24,3,normal,1,,,
+OD3,B,E,8,18,2,normal,2,,,
+OD4,A,E,5,18,2,cold,1,,C,

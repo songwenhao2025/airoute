@@ -1,6 +1,6 @@
-node_id,node_name,node_type,enabled
-A,上海分拨,hub,1
-B,杭州分拨,sort_center,1
-C,南京分拨,sort_center,1
-D,合肥分拨,sort_center,1
-E,武汉分拨,hub,1
+node_id,node_name,node_type,region,enabled,transfer_capacity,service_products,handling_time,handling_cost,latitude,longitude
+A,上海分拨,hub,华东,1,200,normal|cold,2.0,30,31.2281,121.4737
+B,杭州分拨,sort_center,华东,1,120,normal,1.5,15,30.2674,121.4737
+C,南京分拨,sort_center,华东,1,100,normal,1.5,12,32.0674,118.7837
+D,合肥分拨,sort_center,华东,1,80,normal,1.0,10,31.8206,117.2272
+E,武汉分拨,hub,华中,1,150,normal|cold,2.0,30,30.5813,114.3145

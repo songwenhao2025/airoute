@@ -1,0 +1,3 @@
+product_type,max_sla_time,allowed_line_types,handling_priority
+normal,48,trunk|transfer,1
+cold,24,trunk,2

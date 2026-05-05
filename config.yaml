@@ -2,15 +2,31 @@ input:
   nodes_file: data/nodes.csv
   edges_file: data/edges.csv
   od_file: data/od.csv
+  products_file: data/products.csv
 
 output:
   output_dir: output/
 
 routing:
-  candidate_k: 3
+  candidate_k: 5
   shortest_path_weight: travel_time
-  max_hops: 5
+  default_max_hops: 5
+  enable_sla_filter: true
+  enable_product_filter: true
+  enable_forbidden_filter: true
+  enable_must_pass_filter: true
 
 optimization:
-  objective: cost
   solver: ortools
+  objective: total_cost
+  enable_fixed_cost: true
+  enable_min_load: false
+  enable_node_capacity: true
+  allow_partial_fulfillment: false
+  big_m: 100000
+
+weights:
+  transport_cost_weight: 1.0
+  fixed_cost_weight: 1.0
+  sla_penalty_weight: 1000.0
+  low_load_penalty_weight: 100.0

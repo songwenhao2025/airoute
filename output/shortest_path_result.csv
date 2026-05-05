@@ -1,4 +1,5 @@
-od_id,origin,destination,path,reachable,hop_count,total_travel_time,total_cost,shortest_mode
-OD1,A,D,A -> C -> D,True,2,12.0,130.0,cost
-OD2,A,E,A -> C -> D -> E,True,3,17.0,180.0,cost
-OD3,B,E,B -> D -> E,True,2,12.0,140.0,cost
+od_id,origin,destination,path,reachable,hop_count,total_travel_time,total_cost,total_handling_time,total_handling_cost,total_time,total_cost_all_in,shortest_mode
+OD1,A,D,A -> C -> D,True,2,12.0,130.0,1.5,12.0,13.5,142.0,cost
+OD2,A,E,A -> C -> D -> E,True,3,17.0,180.0,2.5,22.0,19.5,202.0,cost
+OD3,B,E,B -> D -> E,True,2,12.0,140.0,1.0,10.0,13.0,150.0,cost
+OD4,A,E,A -> C -> D -> E,True,3,17.0,180.0,2.5,22.0,19.5,202.0,cost

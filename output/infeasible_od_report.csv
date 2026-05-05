@@ -1,0 +1,2 @@
+od_id,infeasible_reason,detail
+OD4,all_paths_filtered_out,"All paths eliminated by constraints: SLA=18, product=cold, forbidden_nodes=C"

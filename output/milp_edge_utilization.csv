@@ -1,8 +1,8 @@
-from_node,to_node,capacity,used_capacity,utilization_rate
-A,B,20,5.0,0.25
-A,C,20,20.0,1.0
-B,C,15,3.0,0.2
-B,D,10,10.0,1.0
-C,D,20,20.0,1.0
-C,E,10,3.0,0.3
-D,E,25,20.0,0.8
+arc_id,from_node,to_node,capacity,used_capacity,utilization_rate,opened
+L1,A,B,40,0.0,0.0,0
+L2,A,C,30,25.0,0.8333,1
+L3,B,C,20,0.0,0.0,0
+L4,B,D,25,8.0,0.32,1
+L5,C,D,25,25.0,1.0,1
+L6,C,E,15,0.0,0.0,0
+L7,D,E,35,23.0,0.6571,1

@@ -1,4 +1,5 @@
-od_id,origin,destination,demand,allocated_demand,status
-OD1,A,D,10,10.0,fulfilled
-OD2,A,E,15,15.0,fulfilled
-OD3,B,E,8,8.0,fulfilled
+od_id,origin,destination,demand,allocated_demand,unserved_demand,average_cost,average_time,status
+OD1,A,D,10,10.0,0.0,142.0,13.5,full_allocated
+OD2,A,E,15,15.0,0.0,202.0,19.5,full_allocated
+OD3,B,E,8,8.0,0.0,150.0,13.0,full_allocated
+OD4,A,E,5,0.0,5.0,0.0,0.0,infeasible
